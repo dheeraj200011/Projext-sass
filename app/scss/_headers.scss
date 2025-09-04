@@ -1,0 +1,17 @@
+.header {
+  border-bottom: 2px solid lightgray;
+  &_logo {
+    padding: 8px 24px;
+  }
+
+  &_hamburger {
+    padding: 8px 24px;
+    color: $darkBlue;
+  }
+
+  &_links {
+    a {
+      text-decoration: none;
+    }
+  }
+}
